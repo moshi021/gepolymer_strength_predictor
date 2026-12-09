@@ -47,6 +47,16 @@ st.markdown("""
     color: #C00000 !important;
     font-weight: 600 !important;
 }
+
+/* Make Input Parameter labels red */
+[data-testid="stNumberInput"] label {
+    color: red !important;
+}
+
+/* Make section headings red */
+h2 {
+    color: red !important;
+}
     
 </style>
 """, unsafe_allow_html=True)
