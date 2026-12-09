@@ -57,6 +57,12 @@ st.markdown("""
 h2 {
     color: red !important;
 }
+
+/* Make entered numerical values red */
+[data-testid="stNumberInput"] input {
+    color: #C00000 !important;
+    font-weight: 600 !important;
+}
     
 </style>
 """, unsafe_allow_html=True)
