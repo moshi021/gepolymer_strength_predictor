@@ -40,8 +40,14 @@ st.markdown("""
 
     /* Target the + and - buttons (SVGs) inside the number input */
     [data-testid="stNumberInput"] button svg {
-        fill: #FFFFFF; /* Make the + and - icons white */
+        fill: #FFFFFF; /* Make the + and - icons white */    
     }
+
+    [data-testid="stWidgetLabel"] p {
+    color: #C00000 !important;
+    font-weight: 600 !important;
+}
+    
 </style>
 """, unsafe_allow_html=True)
 
